@@ -2,4 +2,6 @@
 
 ini nanti dgunakan untuk praktek git
 
-edit: apanyahh
+edit: apanyahh 
+
+edit 2: yahhh
